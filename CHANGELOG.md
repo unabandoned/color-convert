@@ -1,4 +1,13 @@
-# 1.0.0 - 2016-01-07
+# Changelog
+
+## [3.2.0](https://github.com/unabandoned/color-convert/compare/color-convert-v3.1.3...color-convert-v3.2.0) (2026-12-25)
+
+
+### Features
+
+* adopt color-convert as @unabandoned/color-convert ([#1](https://github.com/unabandoned/color-convert/issues/1)) ([1fafba5](https://github.com/unabandoned/color-convert/commit/1fafba55efe043c56455aef011be915cc4ff5f16))
+
+## 1.0.0 - 2016-01-07
 
 - Removed: unused speed test
 - Added: Automatic routing between previously unsupported conversions
@@ -14,7 +23,7 @@
 - Fixed: argument grouping for functions requiring only one argument
 ([#27](https://github.com/Qix-/color-convert/pull/27))
 
-# 0.6.0 - 2015-07-23
+## 0.6.0 - 2015-07-23
 
 - Added: methods to handle
 [ANSI](https://en.wikipedia.org/wiki/ANSI_escape_code#Colors) 16/256 colors:
@@ -44,7 +53,7 @@
   - ansi2keyword
 ([#18](https://github.com/harthur/color-convert/pull/18))
 
-# 0.5.3 - 2015-06-02
+## 0.5.3 - 2015-06-02
 
 - Fixed: hsl2hsv does not return `NaN` anymore when using `[0,0,0]`
 ([#15](https://github.com/harthur/color-convert/issues/15))
