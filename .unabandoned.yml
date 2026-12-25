@@ -1,0 +1,27 @@
+schema: 1
+
+package: "@unabandoned/color-convert"
+
+upstream:
+  repo: Qix-/color-convert
+  reason: "no npm release or commit since 3.1.3 in November 2025"
+
+summary: >-
+  Converts colors between RGB, HSL, HSV, HWB, CMYK, LAB, LCH, ANSI and other
+  models, finding a route when there is no direct conversion.
+
+why-forked: >-
+  @unabandoned/color does its conversions with it, and upstream has gone more
+  than a year without a release or a commit while carrying a runtime
+  dependency of its own. The fork keeps the shipped code as it was in 3.1.3
+  and replaces xo, tsd, chalk and jimp with node:test and a TypeScript check.
+
+used-by:
+  - consumer: "@unabandoned/color"
+    purpose: >-
+      converts between color models, including inside the bootstrap-colorpicker
+      bundle
+
+status: active
+
+tags: [color, conversion]
