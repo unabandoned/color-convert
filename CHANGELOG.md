@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.0](https://github.com/unabandoned/color-convert/compare/color-convert-v3.2.0...color-convert-v3.3.0) (2026-12-26)
+
+
+### Features
+
+* load with require() and carry the color names ([#4](https://github.com/unabandoned/color-convert/issues/4)) ([7436b22](https://github.com/unabandoned/color-convert/commit/7436b2267bc84848f57c5607dc66b46d62dd5f55))
+
 ## [3.2.0](https://github.com/unabandoned/color-convert/compare/color-convert-v3.1.3...color-convert-v3.2.0) (2026-12-25)
 
 
