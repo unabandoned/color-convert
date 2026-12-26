@@ -1,4 +1,6 @@
-import conversions from './conversions.js';
+'use strict';
+
+const conversions = require('./conversions.cjs');
 
 /*
 	This function routes a model to all other models.
@@ -95,4 +97,4 @@ function route(fromModel) {
 	return conversion;
 }
 
-export default route;
+module.exports = route;

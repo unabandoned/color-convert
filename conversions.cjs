@@ -1,6 +1,8 @@
+'use strict';
+
 /* MIT license */
 /* eslint-disable no-mixed-operators */
-import cssKeywords from 'color-name';
+const cssKeywords = require('./color-names.cjs');
 
 // NOTE: conversions should only return primitive values (i.e. arrays, or
 //       values that give correct `typeof` results).
@@ -31,7 +33,7 @@ const convert = {
 	gray: {channels: 1, labels: ['gray']},
 };
 
-export default convert;
+module.exports = convert;
 
 // LAB f(t) constant
 const LAB_FT = (6 / 29) ** 3;
