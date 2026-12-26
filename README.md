@@ -22,6 +22,8 @@ const ansiChannels = convert.ansi16.channels; // 1
 npm install @unabandoned/color-convert
 ```
 
+CommonJS code can load it too: `const convert = require('@unabandoned/color-convert');`
+
 # API
 
 Simply get the property of the _from_ and _to_ conversion that you're looking for.
@@ -142,7 +144,7 @@ hex | ```0xffffff```
 ### keyword
 channel | value
 ---|---
-name | any key from [color-name](https://github.com/colorjs/color-name/blob/master/index.js)
+name | any CSS color keyword, listed in [color-names.cjs](color-names.cjs)
 
 ### apple
 channel | full-scale value

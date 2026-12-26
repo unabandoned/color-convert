@@ -15,12 +15,18 @@ why-forked: >-
   than a year without a release or a commit while carrying a runtime
   dependency of its own. The fork keeps the shipped code as it was in 3.1.3
   and replaces xo, tsd, chalk and jimp with node:test and a TypeScript check.
+  The fork also loads with require(), so CommonJS packages written for the
+  previous major can use it, and carries the CSS color names itself instead of
+  depending on color-name.
 
 used-by:
   - consumer: "@unabandoned/color"
     purpose: >-
       converts between color models, including inside the bootstrap-colorpicker
       bundle
+  - consumer: "ansi-styles 3 and 4 (chalk 2 to 4), color 3 and 4"
+    purpose: >-
+      converts colors for terminal styling, through an override in our projects
 
 status: active
 

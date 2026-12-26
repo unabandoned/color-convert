@@ -1,7 +1,7 @@
 import assert from 'node:assert';
 import {it} from 'node:test';
-import keywords from 'color-name';
-import conversions from '../conversions.js';
+import keywords from '../color-names.cjs';
+import conversions from '../conversions.cjs';
 import convert from '../index.js';
 
 const models = Object.keys(conversions);
